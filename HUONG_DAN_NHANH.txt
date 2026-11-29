@@ -1,0 +1,5 @@
+APP KIỂM KÊ GPMB (chạy trên điện thoại - PWA)
+1. Đưa cả thư mục này lên một địa chỉ HTTPS (Netlify Drop, GitHub Pages, Cloudflare Pages hoặc máy chủ của cơ quan).
+2. Mở địa chỉ bằng Chrome (Android) hoặc Safari (iPhone) -> Cài lên màn hình chính.
+3. Vào Cài đặt: nhập tên cán bộ, dự án, URL Google Apps Script (/exec).
+4. Mở lần đầu khi có mạng; sau đó dùng được offline. Gửi dữ liệu khi có mạng.
